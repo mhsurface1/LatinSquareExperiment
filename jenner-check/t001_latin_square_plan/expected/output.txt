@@ -1,0 +1,9 @@
+                                                  Latin Square Design             17:14 Thursday, December 3, 2026     1
+
+                                                  Chocolate_    Oatmeal_
+                                       Row           Chip        Raisin     Reese
+
+                                       Batch 1         1            3         2
+                                       Batch 2         2            1         3
+                                       Batch 3         3            2         1
+

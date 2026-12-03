@@ -1,0 +1,163 @@
+                               The Jenner System                               1
+                                          17:14 Thursday, December 3, 2026
+
+                               The GLM Procedure
+                            Class Level Information   
+
+                          Class       Levels  Values  
+                          --------  --------  --------
+                          BATCH            3  1 2 3   
+                          FLOUR            3  A B C   
+                          FLAVOR           3  1 2 3   
+
+                     Number of Observations Read         9
+                     Number of Observations Used         9
+
+                               The GLM Procedure
+                           Dependent Variable: Radius                        
+
+   Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+   ---------------  --------  --------------  -----------  --------  --------
+   Model                   6      0.66373333   0.11062222     23.88    0.0407
+   Error                   2      0.00926667   0.00463333                    
+   Corrected Total         8      0.67300000                                 
+
+                   R-Square  Coeff Var  Root MSE  Radius Mean
+                   --------  ---------  --------  -----------
+                   0.986231   4.838999  0.068069     1.406667
+
+        Source          DF   Type I SS  Mean Square   F Value    Pr > F
+        --------  --------  ----------  -----------  --------  --------
+        FLOUR            2  0.48166667   0.24083333     51.98    0.0189
+        FLAVOR           2  0.16746667   0.08373333     18.07    0.0524
+        BATCH            2  0.01460000   0.00730000      1.58    0.3883
+
+        Source          DF  Type III SS  Mean Square   F Value    Pr > F
+        --------  --------  -----------  -----------  --------  --------
+        FLOUR            2   0.48166667   0.24083333     51.98    0.0189
+        FLAVOR           2   0.16746667   0.08373333     18.07    0.0524
+        BATCH            2   0.01460000   0.00730000      1.58    0.3883
+
+                               Output Statistics             
+
+                   Observation  Observed  Predicted  Residual
+                   -----------  --------  ---------  --------
+                             1   1.51000    1.54333  -0.03333
+                             2   1.67000    1.68000  -0.01000
+                             3   0.97000    0.92667   0.04333
+                             4   1.24000    1.25000  -0.01000
+                             5   1.43000    1.38667   0.04333
+                             6   1.45000    1.48333  -0.03333
+                             7   1.95000    1.90667   0.04333
+                             8   1.16000    1.19333  -0.03333
+                             9   1.28000    1.29000  -0.01000
+
+                            Means for Effect: FLOUR        
+
+                     Level         Mean   Std Dev         N
+                     --------  --------  --------  --------
+                     A          1.69000   0.25060         3
+                     B          1.40667   0.11676         3
+                     C          1.12333   0.13868         3
+
+                Tukey's Studentized Range (HSD) Test for Radius
+
+                                             
+                -----------------------------------  --------
+                Alpha                                    0.05
+                Error Degrees of Freedom                    2
+                Error Mean Square                    0.004633
+                Critical Value of Studentized Range   8.33078
+                Minimum Significant Difference         0.3274
+
+                               The Jenner System                               2
+                                          17:14 Thursday, December 3, 2026
+
+
+resid     min                                                                max
+          -0.033333333                                              0.0433333333
+          *--------------------------------------------------------------------*
+-0.03     |r----------------------------|                                      |
+-0.01     |                    r--------|                                      |
+ 0.04     |                             |-------------------------------------r|
+-0.01     |                    r--------|                                      |
+ 0.04     |                             |-------------------------------------r|
+-0.03     |r----------------------------|                                      |
+ 0.04     |                             |-------------------------------------r|
+-0.03     |r----------------------------|                                      |
+-0.01     |                    r--------|                                      |
+          *--------------------------------------------------------------------*
+
+                               The Jenner System                               3
+                                          17:14 Thursday, December 3, 2026
+
+                            The UNIVARIATE Procedure
+                                Variable:  resid
+
+                                    Moments
+
+        N                           9    Sum Weights                  9
+        Mean                -1.48E-16    Sum Observations    -1.332E-15
+        Std Deviation       0.0340343    Variance            0.00115833
+        Skewness           0.52996538    Kurtosis            -1.7142857
+        Uncorrected SS     0.00926667    Corrected SS        0.00926667
+        Coeff Variation    -2.2992E16    Std Error Mean      0.01134477
+
+
+                           Basic Statistical Measures
+ 
+                 Location                    Variability
+
+             Mean     -0.00000     Std Deviation            0.03403
+             Median   -0.01000     Variance                 0.00116
+             Mode     -0.03333     Range                    0.07667
+                                   Interquartile Range      0.07667
+
+     Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                           Tests for Location: Mu0=0
+ 
+                Test           -Statistic-    -----p Value------
+
+                Student's t    t   -13E-15    Pr > |t|    1.0000
+                Sign           M      -1.5    Pr >= |M|   0.5078
+                Signed Rank    S       1.5    Pr >= |S|   0.8672
+
+
+                              Tests for Normality
+ 
+          Test                  --Statistic---    ------p Value------
+
+          Shapiro-Wilk          W     0.783069    Pr < W       0.0131
+          Kolmogorov-Smirnov    D     0.282219    Pr > D       0.0380
+          Cramer-von Mises      W-Sq  0.136169    Pr > W-Sq    0.0298
+          Anderson-Darling      A-Sq  0.850083    Pr > A-Sq    0.0184
+
+                            Quantiles (Definition 5)
+
+                            Level         Quantile
+                            ----------  ----------
+                            100% Max     0.0433333
+                            99%          0.0433333
+                            95%          0.0433333
+                            90%          0.0433333
+                            75% Q3       0.0433333
+                            50% Median  -0.0100000
+                            25% Q1      -0.0333333
+                            10%         -0.0333333
+                            5%          -0.0333333
+                            1%          -0.0333333
+                            0% Min      -0.0333333
+
+                              Extreme Observations           
+
+                          Lowest               Highest
+                        Value       Obs       Value       Obs
+                   ----------  --------  ----------  --------
+                   -0.0333333         1  -0.0100000         4
+                   -0.0333333         8  -0.0100000         9
+                   -0.0333333         6   0.0433333         5
+                   -0.0100000         2   0.0433333         3
+                   -0.0100000         9   0.0433333         7
+

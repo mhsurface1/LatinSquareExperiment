@@ -1,0 +1,39 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          title 'Latin Square Design';
+4             proc plan seed=51490;
+5                factors Row=3 ordered Col=3 ordered / noprint;
+6                treatments Tmt=3 cyclic;
+7                output out=LatinSquare
+8                       Row cvals=('Batch 1' 'Batch 2' 'Batch 3') random
+9                       Col cvals=('Chocolate Chip' 'Reese' 'Oatmeal Raisin') random
+10                      Tmt nvals=(      1     2     3) random;
+11            quit;
+NOTE: PROC PLAN
+NOTE: Design written (9 rows, 3 columns)
+NOTE: PROC PLAN statement used.
+12            proc sort data=LatinSquare out=LatinSquare;
+13               by Row Col;
+14            proc transpose data= LatinSquare(rename=(Col=_NAME_))
+NOTE: PROC SORT data=WORK.LATINSQUARE
+
+NOTE: There were 9 observations read from the data set WORK.LATINSQUARE.
+NOTE: The data set WORK.LATINSQUARE has 9 observations and 3 variables.
+NOTE: PROC SORT statement used.
+15                           out =tLatinSquare(drop=_NAME_);
+16               by Row;
+17               var Tmt;
+18            proc print data=tLatinSquare noobs;
+NOTE: PROC TRANSPOSE data=WORK.LATINSQUARE
+
+NOTE: The data set WORK.TLATINSQUARE has 3 observations and 4 variables.
+19            run;
+NOTE: PROC PRINT data=WORK.TLATINSQUARE
+
+NOTE: PROC PRINT completed: 3 observations printed, 4 variables
+
+NOTE: There were 3 observations read from the data set WORK.TLATINSQUARE.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
