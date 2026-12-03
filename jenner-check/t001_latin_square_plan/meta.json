@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_latin_square_plan",
+  "source_file": "STA 585 Final Project.sas",
+  "source_blob_sha": "bcfc29027472a94a1b1533daf07a9a62bd420723",
+  "source_commit": "77d0d4772d3fcc96a167ef882296d60397a6f43f",
+  "notes": "PROC PLAN Latin square randomisation, sorted and transposed into a 3x3 layout (lines 1-17, unmodified)."
+}

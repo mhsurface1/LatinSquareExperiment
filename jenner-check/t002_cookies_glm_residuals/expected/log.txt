@@ -1,0 +1,45 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          OPTIONS LS=80 ;
+NOTE: Option LS changed to 80.
+4          DATA cookies;
+5          INPUT BATCH FLAVOR FLOUR$ Radius @@;
+6          CARDS;
+10         ;
+11         RUN;
+NOTE: DATA WORK.COOKIES
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: The data set WORK.COOKIES has 9 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+12
+13         PROC GLM;
+14         CLASS BATCH FLOUR FLAVOR;
+15         MODEL RADIUS = FLOUR FLAVOR BATCH/p;
+16         MEANS FLOUR/ LINES CLDIFF TUKEY;
+17         output out=new predicted =yhat residual=resid  ;
+18          run;
+19          proc timeplot data=new;
+NOTE: PROC GLM data=WORK.COOKIES
+
+NOTE: OUTPUT dataset written to: WORK.NEW
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+20          plot resid/joinref ref =0;
+21          run;
+NOTE: PROC TIMEPLOT data=WORK.NEW
+
+NOTE: 9 rows read from dataset 'WORK.NEW'.
+22         PROC UNIVARIATE plot normal  ;
+23           QQPLOT resid / normal;
+24           var resid;
+25           run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_qqplot_resid.svg
+NOTE: ODS plot written: ./ods_output/univariate_plots_resid.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot.svg
+NOTE: ODS plot written: ./ods_output/glm_linesplot.svg

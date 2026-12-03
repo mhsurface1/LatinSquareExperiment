@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-03T17:14:18.832745Z",
+  "_captured_run_id": "r_a5260db6b876422a99da2edeae5f78a6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.COOKIES has 9 observations and 4 variables.",
+    "NOTE: PROC GLM data=WORK.COOKIES",
+    "NOTE: PROC GLM ODS Graphics generated.",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

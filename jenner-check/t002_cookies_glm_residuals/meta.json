@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_cookies_glm_residuals",
+  "source_file": "STA 585 Final Project.sas",
+  "source_blob_sha": "bcfc29027472a94a1b1533daf07a9a62bd420723",
+  "source_commit": "77d0d4772d3fcc96a167ef882296d60397a6f43f",
+  "notes": "Cookie-radius GLM with Tukey means, TIMEPLOT and UNIVARIATE residual checks (lines 20-38 and 45-48, unmodified; inline data already in the script)."
+}
